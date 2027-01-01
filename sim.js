@@ -27,7 +27,7 @@
     crewp2: { t: "lake gang", s: [[20,64,46,46,"BACK","back"],[126,440,72,92,"make","make a plan"],[232,440,72,92,"vote","start a vote"],[332,440,72,92,"games","games"]] },
     crewp3: { t: "hoopers", s: [[20,64,46,46,"BACK","back"],[126,440,72,92,"make","make a plan"],[232,440,72,92,"vote","start a vote"],[332,440,72,92,"games","games"]] }
   };
-  ["sketchy","hot potato","liar liar","who's faking?","same brain","light it up","bluff it","go find it","most likely to","tug of war","who wrote that?","say it in emoji","act it out","lost in drawing","read my mind","brain fight","quick draw","quick trivia"].forEach(function (n, i) {
+  ["sketchy","pass it fast","liar liar","who's faking?","same brain","light it up","bluff it","go find it","most likely to","tug of war","who wrote that?","say it in emoji","act it out","lost in drawing","read my mind","brain fight","quick draw","quick trivia"].forEach(function (n, i) {
     S["how" + (i + 1)] = { t: "how to play " + n, sheet: 1, s: [[24,812,392,62,"BACK","got it"]] };
     S.games.s.push([i % 2 ? 226 : 20, 410 + 115.6 * Math.floor(i / 2), 194, 108, "how" + (i + 1), n]);
   });
